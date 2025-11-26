@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <form action=""> 
+        <input minlength="3" maxlength="20" required type="text" name="fname" placeholder="Enter first name"><br>
+        <input minlength="3" required type="email" name="email" placeholder="Enter email id"><br>
+        <input required type="password" name="pwd" placeholder="password" pattern="^(?=.*[A-Z])(?=.*/d)(?=>*[^A-Za-z0-9])(?!.*/s){8,}$"><br>
+        <b>DOB:</b> <input type="date" name="DOB"><br>
+        <b>salary:</b> <input type="number" name="sal"><br>
+        check in time: <input type="time" name="intime"><br>
+        <textarea name="address" cols="30" rows="3" placeholder="address"></textarea><br>
+        Department: <select name="dept" id="">
+        <option value="cs-ai">computer science with ai</option>
+        <option value="cs">computer science</option>
+        <option value="mca">master of computer</option>
+        <option value="ca">computer application</option>
+        </select> <br>
+        gender<input type="radio" name="gender">male
+        <input type="radio" name="gender">female <br>
+        choose elective: <br>
+        <input type="checkbox" name="elective" value="java">java programing <br>
+        <input type="checkbox" name="elective" value="python">python programing <br>
+        <input type="checkbox" name="elective" value="django">Web development using django <br>
+        <input type="checkbox" name="elective" value="AI">artificial intelligance <br>
+        <input type="checkbox" name="elective" value="ML"> machine learning <br>
+        <input type="submit" value="save"><br>
+       <input type="reset" value="clear all">
+    </form>
+</body>
+</html>
